@@ -1,0 +1,526 @@
+/* ============================================================
+   TVK OUTFITTERS — Cinematic intro / brand reveal
+   Phase 1: SVG elephants march in with walking legs (0–3s)
+   Phase 2: Elephants TRUMPET — trunk animates up, sound waves (3–4s)
+   Phase 3: Elephants part, Vijay rises heroically (4–7.5s)
+   Phase 4: Brand card, then dissolve to website (7.5–10.5s)
+   ============================================================ */
+
+body.intro-active { overflow: hidden; }
+
+#tvk-intro {
+  position: fixed; inset: 0; z-index: 9999;
+  background: #2A0F12;
+  overflow: hidden;
+  display: grid; place-items: center;
+  opacity: 1;
+  animation: introSafety 0s linear 13s forwards;
+}
+@keyframes introSafety { to { opacity: 0; visibility: hidden; pointer-events: none; } }
+
+#tvk-intro.intro--out {
+  transition: opacity .9s var(--ease), transform .9s var(--ease);
+  opacity: 0;
+  transform: scale(1.06);
+  pointer-events: none;
+}
+#tvk-intro.intro--done { display: none; }
+
+/* ---- background layers ---- */
+.intro-bg {
+  position: absolute; inset: 0;
+  background:
+    radial-gradient(120% 90% at 50% 38%, #5C2126 0%, #4E1A1F 40%, #2A0F12 100%);
+  opacity: 0; animation: introBgIn 1.2s var(--ease) .05s forwards;
+}
+@keyframes introBgIn { to { opacity: 1; } }
+
+.intro-vignette {
+  position: absolute; inset: 0; pointer-events: none;
+  background: radial-gradient(120% 120% at 50% 50%, transparent 52%, rgba(20,7,9,.75) 100%);
+  animation: introBreathe 7s ease-in-out infinite alternate;
+}
+@keyframes introBreathe { from { opacity: .8; } to { opacity: 1; } }
+
+.intro-ground {
+  position: absolute; left: 0; right: 0; bottom: 0; height: 36vh;
+  background:
+    radial-gradient(75% 36% at 50% 100%, rgba(201,162,74,.22), transparent 68%),
+    linear-gradient(180deg, transparent, rgba(20,7,9,.55));
+  opacity: 0;
+  animation: groundIn 1.2s var(--ease) .35s forwards;
+}
+@keyframes groundIn { to { opacity: 1; } }
+
+/* gold dust particles */
+.intro-particles { position: absolute; inset: 0; pointer-events: none; }
+.intro-particles .p {
+  position: absolute; bottom: -10px; width: 3px; height: 3px; border-radius: 50%;
+  background: radial-gradient(circle, var(--gold-soft), rgba(201,162,74,0));
+  opacity: 0; animation: floatUp linear infinite;
+}
+@keyframes floatUp {
+  0% { transform: translateY(0) scale(.6); opacity: 0; }
+  12% { opacity: .9; }
+  88% { opacity: .7; }
+  100% { transform: translateY(-104vh) scale(1); opacity: 0; }
+}
+
+/* ============================================================
+   ELEPHANT WRAPPER — positioning & march-in
+   ============================================================ */
+
+.intro-elephant-wrap {
+  position: absolute;
+  bottom: 4%;
+  width: clamp(200px, 28vw, 400px);
+  z-index: 4;
+  pointer-events: none;
+}
+
+.ele-svg {
+  width: 100%;
+  height: auto;
+  display: block;
+  filter: drop-shadow(0 16px 32px rgba(0,0,0,.45));
+}
+
+/* Left elephant — faces right (default SVG direction) */
+.intro-elephant-wrap.left {
+  left: -5%;
+  opacity: 0;
+  transform: translateX(-100%);
+  animation:
+    eleLeftMarch 2.6s cubic-bezier(.22,.68,.36,1) .3s forwards,
+    eleLeftPart 1.4s var(--ease) 4.2s forwards;
+}
+
+/* Right elephant — faces left (mirrored) */
+.intro-elephant-wrap.right {
+  right: -5%;
+  opacity: 0;
+  transform: translateX(100%) scaleX(-1);
+  animation:
+    eleRightMarch 2.6s cubic-bezier(.22,.68,.36,1) .5s forwards,
+    eleRightPart 1.4s var(--ease) 4.2s forwards;
+}
+
+/* March keyframes */
+@keyframes eleLeftMarch {
+  0% { opacity: 0; transform: translateX(-100%); }
+  20% { opacity: .7; }
+  100% { opacity: 1; transform: translateX(10vw); }
+}
+@keyframes eleRightMarch {
+  0% { opacity: 0; transform: translateX(100%) scaleX(-1); }
+  20% { opacity: .7; }
+  100% { opacity: 1; transform: translateX(-10vw) scaleX(-1); }
+}
+
+/* Part to sides for Vijay */
+@keyframes eleLeftPart {
+  0% { opacity: 1; transform: translateX(10vw); }
+  100% { opacity: .3; transform: translateX(-15vw) scale(.8); }
+}
+@keyframes eleRightPart {
+  0% { opacity: 1; transform: translateX(-10vw) scaleX(-1); }
+  100% { opacity: .3; transform: translateX(15vw) scaleX(-1) scale(.8); }
+}
+
+/* ============================================================
+   ELEPHANT BODY PART ANIMATIONS
+   ============================================================ */
+
+/* ---- Walking legs (during march phase 0–3s) ---- */
+.ele-leg-fl {
+  transform-origin: 272px 255px;
+  animation: legFrontLeft .5s ease-in-out .3s 5 alternate;
+}
+.ele-leg-fr {
+  transform-origin: 292px 255px;
+  animation: legFrontRight .5s ease-in-out .55s 5 alternate;
+}
+.ele-leg-bl {
+  transform-origin: 133px 255px;
+  animation: legBackLeft .5s ease-in-out .55s 5 alternate;
+}
+.ele-leg-br {
+  transform-origin: 157px 255px;
+  animation: legBackRight .5s ease-in-out .3s 5 alternate;
+}
+
+@keyframes legFrontLeft {
+  0% { transform: rotate(12deg); }
+  100% { transform: rotate(-12deg); }
+}
+@keyframes legFrontRight {
+  0% { transform: rotate(-10deg); }
+  100% { transform: rotate(10deg); }
+}
+@keyframes legBackLeft {
+  0% { transform: rotate(10deg); }
+  100% { transform: rotate(-10deg); }
+}
+@keyframes legBackRight {
+  0% { transform: rotate(-12deg); }
+  100% { transform: rotate(12deg); }
+}
+
+/* ---- Body bob while walking ---- */
+.ele-body {
+  animation: bodyBob .5s ease-in-out .3s 5 alternate;
+}
+@keyframes bodyBob {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(-3px); }
+}
+
+/* ---- Head bob ---- */
+.ele-head {
+  animation: headBob .5s ease-in-out .3s 5 alternate;
+}
+@keyframes headBob {
+  0% { transform: translateY(0) rotate(0deg); }
+  100% { transform: translateY(-4px) rotate(1deg); }
+}
+
+/* ---- Ear flap ---- */
+.ele-ear {
+  transform-origin: 310px 140px;
+  animation:
+    earFlap .6s ease-in-out .3s 4 alternate,
+    earTrumpet .3s ease-in-out 3.0s 4 alternate;
+}
+@keyframes earFlap {
+  0% { transform: rotate(-10deg) scaleX(1); }
+  100% { transform: rotate(-10deg) scaleX(.82); }
+}
+@keyframes earTrumpet {
+  0% { transform: rotate(-10deg) scaleX(1); }
+  100% { transform: rotate(-15deg) scaleX(1.15); }
+}
+
+/* ---- Tail swish ---- */
+.ele-tail {
+  transform-origin: 95px 185px;
+  animation: tailSwish .7s ease-in-out .3s 7 alternate;
+}
+@keyframes tailSwish {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(8deg); }
+}
+
+/* ============================================================
+   TRUNK TRUMPET ANIMATION — the showstopper!
+   Phase 1 (0–2.8s): trunk hangs down naturally, slight sway
+   Phase 2 (2.8–4s): trunk curls UP in trumpet pose, holds
+   ============================================================ */
+
+.ele-trunk {
+  transform-origin: 355px 168px;
+  animation:
+    trunkSway .8s ease-in-out .3s 3 alternate,
+    trunkTrumpet .8s cubic-bezier(.34,1.56,.64,1) 2.8s forwards;
+}
+
+.ele-trunk-tip {
+  animation:
+    trunkTipSway .8s ease-in-out .3s 3 alternate,
+    trunkTipTrumpet .8s cubic-bezier(.34,1.56,.64,1) 2.8s forwards;
+}
+
+.ele-tusk {
+  animation: tuskLift .8s cubic-bezier(.34,1.56,.64,1) 2.8s forwards;
+}
+
+/* Gentle trunk sway during walk */
+@keyframes trunkSway {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(3deg); }
+}
+@keyframes trunkTipSway {
+  0% { transform: translateY(0); }
+  100% { transform: translateY(4px); }
+}
+
+/* TRUMPET! Trunk curls upward dramatically */
+@keyframes trunkTrumpet {
+  0% { transform: rotate(0deg); }
+  40% { transform: rotate(-65deg) scaleY(.9); }
+  70% { transform: rotate(-80deg) scaleY(.85); }
+  85% { transform: rotate(-72deg) scaleY(.88); }
+  100% { transform: rotate(-75deg) scaleY(.86); }
+}
+
+@keyframes trunkTipTrumpet {
+  0% { transform: translate(0, 0); opacity: 1; }
+  40% { transform: translate(-50px, -120px); opacity: .8; }
+  100% { transform: translate(-45px, -130px); opacity: .6; }
+}
+
+@keyframes tuskLift {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(-8deg) translateY(-3px); }
+}
+
+/* ============================================================
+   TRUMPET SOUND WAVES — expanding arcs from trunk tip
+   ============================================================ */
+
+.ele-sound-wave {
+  position: absolute;
+  top: 15%;
+  right: -5%;
+  width: 40px;
+  height: 40px;
+  border: 2px solid rgba(201,162,74,.6);
+  border-radius: 50%;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Mirror for right elephant — sound goes left */
+.intro-elephant-wrap.right .ele-sound-wave {
+  right: auto;
+  left: -5%;
+}
+
+.ele-sound-wave.sw1 {
+  animation: soundWave .9s ease-out 3.1s forwards;
+}
+.ele-sound-wave.sw2 {
+  animation: soundWave .9s ease-out 3.3s forwards;
+  width: 30px; height: 30px;
+}
+.ele-sound-wave.sw3 {
+  animation: soundWave .9s ease-out 3.5s forwards;
+  width: 50px; height: 50px;
+}
+
+@keyframes soundWave {
+  0% { opacity: 0; transform: scale(.5); }
+  20% { opacity: .8; }
+  100% { opacity: 0; transform: scale(3.5); }
+}
+
+/* ============================================================
+   ELEPHANT GLOW HALO
+   ============================================================ */
+
+.ele-glow {
+  position: absolute;
+  inset: -20%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(201,162,74,.18) 0%, rgba(201,162,74,.06) 40%, transparent 70%);
+  opacity: 0;
+  animation: eleGlowIn 1.5s var(--ease) 1.5s forwards, eleGlowPulse 2s ease-in-out 3s infinite alternate;
+  pointer-events: none;
+}
+
+@keyframes eleGlowIn { 0% { opacity: 0; } 100% { opacity: 1; } }
+@keyframes eleGlowPulse { from { opacity: .5; transform: scale(1); } to { opacity: .9; transform: scale(1.06); } }
+
+/* ============================================================
+   PHASE 2: TRUMPET FLASH (3–3.5s)
+   ============================================================ */
+
+.intro-trumpet-flash {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  background: radial-gradient(circle at 50% 50%, rgba(232,199,122,.45) 0%, rgba(201,162,74,.12) 30%, transparent 65%);
+  opacity: 0;
+  pointer-events: none;
+  animation: trumpetFlash .7s ease-out 3.2s forwards;
+}
+
+@keyframes trumpetFlash {
+  0% { opacity: 0; transform: scale(.8); }
+  30% { opacity: 1; transform: scale(1.1); }
+  100% { opacity: 0; transform: scale(1.3); }
+}
+
+/* ============================================================
+   PHASE 3: VIJAY HEROIC REVEAL (4–7.5s)
+   ============================================================ */
+
+.intro-stage {
+  position: relative; z-index: 6;
+  display: grid; place-items: center;
+  width: min(92vw, 1080px);
+}
+
+.intro-light {
+  position: absolute; width: min(64vw, 620px); aspect-ratio: 1;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(232,199,122,.28), rgba(201,162,74,.1) 34%, transparent 70%);
+  opacity: 0; transform: scale(.72);
+  animation: flagLight 1s var(--ease) 3.8s forwards, flagLightOut .65s var(--ease) 8s forwards;
+  pointer-events: none;
+}
+@keyframes flagLight { to { opacity: 1; transform: scale(1); } }
+@keyframes flagLightOut { to { opacity: 0; transform: scale(1.12); } }
+
+.intro-vijay {
+  position: absolute;
+  z-index: 6;
+  width: min(76vw, 760px);
+  display: grid;
+  place-items: center;
+  opacity: 0;
+  transform: translateY(60px) scale(.85);
+  filter: drop-shadow(0 38px 56px rgba(0,0,0,.55));
+  animation:
+    vijayIn 1.2s cubic-bezier(.16,.84,.2,1) 4.0s forwards,
+    vijayHold 2.4s ease-in-out 5.2s infinite alternate,
+    vijayOut .75s var(--ease) 8.2s forwards;
+}
+.intro-vijay::before {
+  content: "";
+  position: absolute;
+  left: 10%; right: 10%; bottom: 0; height: 40px;
+  background: radial-gradient(ellipse, rgba(201,162,74,.3) 0%, transparent 80%);
+  transform: translateY(20px);
+  z-index: -1;
+  opacity: 0;
+  animation: vijayGlowLine .8s var(--ease) 4.3s forwards;
+}
+.intro-vijay::after {
+  content: "";
+  position: absolute;
+  left: 21%; right: 20%; bottom: 3%; height: 14%;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, rgba(0,0,0,.42), transparent 70%);
+  transform: translateY(20px);
+  z-index: -1;
+}
+.intro-vijay img {
+  width: 100%;
+  height: auto;
+  max-height: min(78vh, 760px);
+  object-fit: contain;
+}
+@keyframes vijayIn {
+  0% { opacity: 0; transform: translateY(60px) scale(.85); }
+  50% { opacity: .7; }
+  75% { opacity: 1; transform: translateY(-12px) scale(1.03); }
+  100% { opacity: 1; transform: translateY(0) scale(1); }
+}
+@keyframes vijayHold {
+  from { transform: translateY(0) scale(1); }
+  to { transform: translateY(-8px) scale(1.01); }
+}
+@keyframes vijayOut {
+  to { opacity: 0; transform: translateY(-24px) scale(.97); }
+}
+@keyframes vijayGlowLine {
+  0% { opacity: 0; }
+  100% { opacity: 1; }
+}
+
+/* ============================================================
+   PHASE 4: BRAND CARD (8–10.5s)
+   ============================================================ */
+
+.intro-card {
+  position: absolute; z-index: 7;
+  width: min(86vw, 720px); aspect-ratio: 1006 / 615;
+  border-radius: 8px; overflow: hidden; opacity: 0;
+  box-shadow: 0 50px 110px -40px rgba(0,0,0,.8);
+  transform: translateY(30px) scale(.94);
+  animation: cardIn .9s var(--ease) 8.6s forwards;
+}
+.intro-card img {
+  width: 100%; height: 100%; object-fit: cover;
+  transform: scale(1.08);
+  animation: cardZoom 2.2s var(--ease) 8.6s forwards;
+}
+.intro-card .card-frame {
+  position: absolute; inset: 12px;
+  border: 1px solid rgba(201,162,74,0);
+  border-radius: 4px;
+  animation: frameDraw .8s var(--ease) 9.1s forwards;
+}
+.intro-card .card-sheen {
+  position: absolute; inset: 0;
+  background: linear-gradient(105deg, transparent 38%, rgba(255,255,255,.5) 50%, transparent 62%);
+  transform: translateX(-120%);
+  animation: cardSheen 1.1s var(--ease) 9.4s forwards;
+}
+@keyframes cardIn { to { opacity: 1; transform: translateY(0) scale(1); } }
+@keyframes cardZoom { to { transform: scale(1); } }
+@keyframes frameDraw { to { border-color: rgba(201,162,74,.55); } }
+@keyframes cardSheen { to { transform: translateX(120%); } }
+
+/* ---- skip ---- */
+.intro-skip {
+  position: absolute; right: 26px; bottom: 24px; z-index: 20;
+  background: transparent; border: 1px solid rgba(201,162,74,.4);
+  color: var(--gold-soft); font-family: var(--sans);
+  font-size: .68rem; font-weight: 600; letter-spacing: .22em; text-transform: uppercase;
+  padding: .8em 1.4em; border-radius: 3px; cursor: pointer;
+  opacity: 0; animation: skipIn .6s var(--ease) 1.1s forwards;
+  transition: background .3s var(--ease), color .3s var(--ease), border-color .3s var(--ease);
+}
+.intro-skip:hover { background: rgba(201,162,74,.12); border-color: var(--gold); }
+@keyframes skipIn { to { opacity: .85; } }
+
+/* replay button (footer) */
+.intro-replay {
+  background: none; border: 0; cursor: pointer; color: var(--gold-soft);
+  font-family: var(--sans); font-size: .76rem; letter-spacing: .04em;
+  display: inline-flex; align-items: center; gap: 8px; padding: 6px 0;
+  transition: color .3s var(--ease);
+}
+.intro-replay:hover { color: var(--gold); }
+.intro-replay svg { width: 13px; height: 13px; }
+
+/* ============================================================
+   ACCESSIBILITY & RESPONSIVE
+   ============================================================ */
+
+@media (prefers-reduced-motion: reduce) {
+  #tvk-intro { display: none !important; }
+  body.intro-active { overflow: auto; }
+}
+
+@media (max-width: 600px) {
+  .intro-card { width: 90vw; }
+
+  .intro-elephant-wrap {
+    width: clamp(160px, 48vw, 280px);
+    bottom: 8%;
+  }
+  .intro-elephant-wrap.left {
+    animation-name: eleLeftMarchMobile, eleLeftPartMobile;
+  }
+  .intro-elephant-wrap.right {
+    animation-name: eleRightMarchMobile, eleRightPartMobile;
+  }
+
+  .intro-vijay { width: 100vw; }
+  .intro-vijay img { max-height: 68vh; }
+
+  .ele-sound-wave {
+    width: 24px; height: 24px;
+  }
+}
+
+@keyframes eleLeftMarchMobile {
+  0% { opacity: 0; transform: translateX(-110%); }
+  20% { opacity: .7; }
+  100% { opacity: 1; transform: translateX(0vw); }
+}
+@keyframes eleRightMarchMobile {
+  0% { opacity: 0; transform: translateX(110%) scaleX(-1); }
+  20% { opacity: .7; }
+  100% { opacity: 1; transform: translateX(0vw) scaleX(-1); }
+}
+@keyframes eleLeftPartMobile {
+  0% { opacity: 1; transform: translateX(0vw); }
+  100% { opacity: .25; transform: translateX(-30vw) scale(.75); }
+}
+@keyframes eleRightPartMobile {
+  0% { opacity: 1; transform: translateX(0vw) scaleX(-1); }
+  100% { opacity: .25; transform: translateX(30vw) scaleX(-1) scale(.75); }
+}

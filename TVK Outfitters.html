@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>TVK Outfitters — Founder’s Linen Box</title>
+<meta name="description" content="TVK Outfitters Founder’s Linen Box: premium white linen shirts and tees packed in a maroon and gold collector gift box." />
+<meta property="og:title" content="TVK Outfitters — Founder’s Linen Box" />
+<meta property="og:description" content="White linen shirts and tees, gift-packed in a TVK themed collector box." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="assets/founders-edition.jpg" />
+<meta name="theme-color" content="#4E1A1F" />
+<link rel="icon" href="assets/tvk-seal.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,500&family=Manrope:wght@400;500;600;700;800&family=Noto+Serif+Tamil:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+<link rel="stylesheet" href="intro.css" />
+<script>document.documentElement.classList.add("js");</script>
+</head>
+<body>
+
+<!-- ============ CINEMATIC INTRO ============ -->
+<div id="tvk-intro" data-screen-label="intro 0s">
+  <div class="intro-bg"></div>
+  <div class="intro-vignette"></div>
+  <div class="intro-ground" aria-hidden="true"></div>
+  <div class="intro-particles" aria-hidden="true"></div>
+
+  <!-- LEFT animated SVG elephant (faces right) -->
+  <div class="intro-elephant-wrap left" aria-hidden="true">
+    <svg class="ele-svg" viewBox="0 0 400 350" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <!-- Body -->
+      <ellipse class="ele-body" cx="200" cy="195" rx="105" ry="75" fill="#8B7D5A"/>
+      <!-- Head -->
+      <circle class="ele-head" cx="310" cy="155" r="52" fill="#8B7D5A"/>
+      <!-- Ear -->
+      <ellipse class="ele-ear" cx="290" cy="140" rx="32" ry="42" fill="#7A6E4E" transform="rotate(-10 290 140)"/>
+      <!-- Eye -->
+      <circle cx="330" cy="148" r="5" fill="#2A0F12"/>
+      <circle cx="332" cy="146" r="1.5" fill="#fff" opacity=".7"/>
+      <!-- Trunk — animated piece -->
+      <path class="ele-trunk" d="M355 168 Q370 175, 375 195 Q378 215, 368 240 Q360 260, 355 270 Q350 278, 348 268 Q353 250, 355 235 Q358 210, 352 190 Q348 178, 355 168Z" fill="#8B7D5A" stroke="#7A6E4E" stroke-width="1"/>
+      <circle class="ele-trunk-tip" cx="350" cy="270" r="4" fill="#8B7D5A"/>
+      <!-- Tusks -->
+      <path class="ele-tusk" d="M340 175 Q345 195, 338 210 Q336 215, 340 212 Q348 200, 344 178Z" fill="#F4EFE6" stroke="#d4c9a8" stroke-width="0.5"/>
+      <!-- Front legs -->
+      <rect class="ele-leg-fl" x="260" y="255" width="24" height="75" rx="10" fill="#7A6E4E"/>
+      <rect class="ele-leg-fr" x="280" y="255" width="24" height="75" rx="10" fill="#8B7D5A"/>
+      <!-- Back legs -->
+      <rect class="ele-leg-bl" x="120" y="255" width="26" height="72" rx="10" fill="#7A6E4E"/>
+      <rect class="ele-leg-br" x="144" y="255" width="26" height="72" rx="10" fill="#8B7D5A"/>
+      <!-- Tail -->
+      <path class="ele-tail" d="M95 185 Q75 175, 65 195 Q58 215, 65 230 Q68 235, 62 238" stroke="#7A6E4E" stroke-width="4" stroke-linecap="round" fill="none"/>
+      <circle cx="60" cy="240" r="4" fill="#7A6E4E"/>
+      <!-- Decorative blanket (red & gold) -->
+      <path d="M150 155 Q200 140, 260 155 L270 190 Q200 200, 140 190Z" fill="#B8252A" opacity=".85"/>
+      <path d="M155 165 Q200 155, 255 165 L260 182 Q200 190, 148 182Z" fill="#E8B23A" opacity=".85"/>
+      <path d="M150 155 Q200 140, 260 155" stroke="#C9A24A" stroke-width="2" fill="none"/>
+      <path d="M140 190 Q200 200, 270 190" stroke="#C9A24A" stroke-width="2" fill="none"/>
+      <!-- Headpiece crown -->
+      <path d="M300 108 L310 95 L320 108" fill="#C9A24A"/>
+      <circle cx="310" cy="93" r="4" fill="#E8B23A"/>
+      <rect x="296" y="108" width="28" height="6" rx="2" fill="#C9A24A"/>
+      <!-- Anklets -->
+      <rect x="262" y="318" width="20" height="5" rx="2" fill="#C9A24A"/>
+      <rect x="282" y="318" width="20" height="5" rx="2" fill="#C9A24A"/>
+      <rect x="122" y="316" width="22" height="5" rx="2" fill="#C9A24A"/>
+      <rect x="146" y="316" width="22" height="5" rx="2" fill="#C9A24A"/>
+      <!-- Necklace -->
+      <path d="M290 195 Q310 205, 330 195" stroke="#C9A24A" stroke-width="2" fill="none"/>
+      <circle cx="310" cy="205" r="4" fill="#E8B23A"/>
+    </svg>
+    <span class="ele-glow"></span>
+    <span class="ele-sound-wave sw1"></span>
+    <span class="ele-sound-wave sw2"></span>
+    <span class="ele-sound-wave sw3"></span>
+  </div>
+
+  <!-- RIGHT animated SVG elephant (faces left — mirrored) -->
+  <div class="intro-elephant-wrap right" aria-hidden="true">
+    <svg class="ele-svg" viewBox="0 0 400 350" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <ellipse class="ele-body" cx="200" cy="195" rx="105" ry="75" fill="#8B7D5A"/>
+      <circle class="ele-head" cx="310" cy="155" r="52" fill="#8B7D5A"/>
+      <ellipse class="ele-ear" cx="290" cy="140" rx="32" ry="42" fill="#7A6E4E" transform="rotate(-10 290 140)"/>
+      <circle cx="330" cy="148" r="5" fill="#2A0F12"/>
+      <circle cx="332" cy="146" r="1.5" fill="#fff" opacity=".7"/>
+      <path class="ele-trunk" d="M355 168 Q370 175, 375 195 Q378 215, 368 240 Q360 260, 355 270 Q350 278, 348 268 Q353 250, 355 235 Q358 210, 352 190 Q348 178, 355 168Z" fill="#8B7D5A" stroke="#7A6E4E" stroke-width="1"/>
+      <circle class="ele-trunk-tip" cx="350" cy="270" r="4" fill="#8B7D5A"/>
+      <path class="ele-tusk" d="M340 175 Q345 195, 338 210 Q336 215, 340 212 Q348 200, 344 178Z" fill="#F4EFE6" stroke="#d4c9a8" stroke-width="0.5"/>
+      <rect class="ele-leg-fl" x="260" y="255" width="24" height="75" rx="10" fill="#7A6E4E"/>
+      <rect class="ele-leg-fr" x="280" y="255" width="24" height="75" rx="10" fill="#8B7D5A"/>
+      <rect class="ele-leg-bl" x="120" y="255" width="26" height="72" rx="10" fill="#7A6E4E"/>
+      <rect class="ele-leg-br" x="144" y="255" width="26" height="72" rx="10" fill="#8B7D5A"/>
+      <path class="ele-tail" d="M95 185 Q75 175, 65 195 Q58 215, 65 230 Q68 235, 62 238" stroke="#7A6E4E" stroke-width="4" stroke-linecap="round" fill="none"/>
+      <circle cx="60" cy="240" r="4" fill="#7A6E4E"/>
+      <path d="M150 155 Q200 140, 260 155 L270 190 Q200 200, 140 190Z" fill="#B8252A" opacity=".85"/>
+      <path d="M155 165 Q200 155, 255 165 L260 182 Q200 190, 148 182Z" fill="#E8B23A" opacity=".85"/>
+      <path d="M150 155 Q200 140, 260 155" stroke="#C9A24A" stroke-width="2" fill="none"/>
+      <path d="M140 190 Q200 200, 270 190" stroke="#C9A24A" stroke-width="2" fill="none"/>
+      <path d="M300 108 L310 95 L320 108" fill="#C9A24A"/>
+      <circle cx="310" cy="93" r="4" fill="#E8B23A"/>
+      <rect x="296" y="108" width="28" height="6" rx="2" fill="#C9A24A"/>
+      <rect x="262" y="318" width="20" height="5" rx="2" fill="#C9A24A"/>
+      <rect x="282" y="318" width="20" height="5" rx="2" fill="#C9A24A"/>
+      <rect x="122" y="316" width="22" height="5" rx="2" fill="#C9A24A"/>
+      <rect x="146" y="316" width="22" height="5" rx="2" fill="#C9A24A"/>
+      <path d="M290 195 Q310 205, 330 195" stroke="#C9A24A" stroke-width="2" fill="none"/>
+      <circle cx="310" cy="205" r="4" fill="#E8B23A"/>
+    </svg>
+    <span class="ele-glow"></span>
+    <span class="ele-sound-wave sw1"></span>
+    <span class="ele-sound-wave sw2"></span>
+    <span class="ele-sound-wave sw3"></span>
+  </div>
+
+  <!-- Elephant trumpet flash -->
+  <div class="intro-trumpet-flash" aria-hidden="true"></div>
+
+  <!-- Vijay heroic reveal -->
+  <div class="intro-stage">
+    <div class="intro-light" aria-hidden="true"></div>
+
+    <div class="intro-vijay">
+      <img src="assets/vijay-flag-cutout.png" alt="Vijay holding the TVK flag while wearing a white linen shirt" />
+    </div>
+
+    <div class="intro-card">
+      <img src="assets/tvk-lid.png" alt="TVK Clothing &amp; Co. — Wear the Legacy. Live the Identity." />
+      <span class="card-frame"></span>
+      <span class="card-sheen"></span>
+    </div>
+  </div>
+
+  <button class="intro-skip" type="button">Skip Intro</button>
+</div>
+
+<!-- ============ NAV ============ -->
+<nav class="nav" id="nav">
+  <a href="#top" class="brand">
+    <span class="wordmark">
+      <span class="tvk">T<span class="dot"></span>V<span class="dot"></span>K</span>
+      <span class="sub">Outfitters</span>
+    </span>
+  </a>
+  <div class="nav-links">
+    <a href="#shirts">Shirts</a>
+    <a href="#tshirts">T-Shirts</a>
+    <a href="#packaging">Packaging</a>
+    <a href="#story">Our Story</a>
+  </div>
+  <div class="nav-right">
+    <a href="#shirts" class="btn btn-gold">Shop Now</a>
+    <button class="hamburger" id="hamburger" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobileMenu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu">
+  <a href="#shirts">Shirts</a>
+  <a href="#tshirts">T-Shirts</a>
+  <a href="#packaging">Packaging</a>
+  <a href="#story">Our Story</a>
+  <a href="#shirts" class="btn btn-gold" style="margin-top:10px;">Shop Now</a>
+</div>
+
+<div class="order-panel" id="orderPanel" aria-hidden="true">
+  <button class="order-backdrop" type="button" data-order-close aria-label="Close order panel"></button>
+  <aside class="order-sheet" role="dialog" aria-modal="true" aria-labelledby="orderTitle">
+    <button class="order-close" type="button" data-order-close aria-label="Close order panel">×</button>
+    <span class="eyebrow">Pre-order Enquiry</span>
+    <h2 id="orderTitle">Reserve Your Founder’s Linen Box</h2>
+    <p id="orderProduct">Select a product to prepare your enquiry.</p>
+    <div class="order-form">
+      <label>
+        <span>Size</span>
+        <select id="orderSize">
+          <option>XS</option>
+          <option>S</option>
+          <option selected>M</option>
+          <option>L</option>
+          <option>XL</option>
+          <option>XXL</option>
+        </select>
+      </label>
+      <label>
+        <span>Quantity</span>
+        <input id="orderQty" type="number" min="1" value="1" inputmode="numeric" />
+      </label>
+    </div>
+    <div class="order-summary">
+      <span>Estimated total</span>
+      <strong id="orderTotal">₹0</strong>
+    </div>
+    <div class="order-actions">
+      <a id="orderWhatsApp" class="btn btn-gold" href="https://wa.me/?text=I%20want%20to%20pre-order%20from%20TVK%20Outfitters" target="_blank" rel="noopener">WhatsApp Enquiry</a>
+      <a id="orderEmail" class="btn btn-outline" href="mailto:orders@tvkoutfitters.com?subject=TVK%20Outfitters%20Pre-order">Email</a>
+    </div>
+    <p class="order-note">Replace the WhatsApp destination and order email with your live store details before publishing.</p>
+  </aside>
+</div>
+
+<!-- ============ HERO ============ -->
+<header class="hero" id="top">
+  <div class="hero-watermark" id="heroWatermark">
+    <svg width="100%" height="100%" preserveAspectRatio="xMidYMid slice" viewBox="0 0 1000 1000" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+      <defs>
+        <radialGradient id="hg" cx="72%" cy="14%" r="80%">
+          <stop offset="0%" stop-color="#5C2126"/>
+          <stop offset="100%" stop-color="#3A1216"/>
+        </radialGradient>
+      </defs>
+      <rect width="1000" height="1000" fill="url(#hg)"/>
+      <g stroke="#C9A24A" stroke-width="1" opacity="0.10">
+        <circle cx="500" cy="500" r="300"/>
+        <circle cx="500" cy="500" r="220"/>
+        <circle cx="500" cy="500" r="140"/>
+      </g>
+    </svg>
+  </div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow reveal">
+      <span class="flag" aria-hidden="true">
+        <svg width="34" height="22" viewBox="0 0 34 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <line x1="3" y1="1" x2="3" y2="21" stroke="#C9A24A" stroke-width="1.6" stroke-linecap="round"/>
+          <circle cx="3" cy="2" r="2" fill="#C9A24A"/>
+          <path d="M5 4 H30 V9 H5 Z" fill="#B8252A"/>
+          <path d="M5 9 H30 V14 H5 Z" fill="#E8B23A"/>
+        </svg>
+      </span>
+      <span class="eyebrow">Premium Apparel · Est. 2024 · Tamil Nadu</span>
+    </div>
+
+    <h1>
+      <span class="line"><span class="word gold-text" data-w>Founder’s</span> <span class="word gold-text" data-w>Linen</span></span>
+      <span class="line"><span class="word" data-w>Box.</span></span>
+    </h1>
+
+    <p class="sub-tamil reveal d2">தமிழனின் அடையாளம்</p>
+    <p class="lede reveal d3">Premium white linen shirts and tees, packed in a maroon-and-gold collector box built for gifting, rallies, and everyday pride.</p>
+
+    <div class="hero-cta reveal d4">
+      <a href="#shirts" class="btn btn-gold">Shop the Box</a>
+      <a href="#packaging" class="btn btn-outline">See Packaging</a>
+    </div>
+    <div class="hero-proof reveal d4" aria-label="Box contents">
+      <span>White linen shirt</span>
+      <span>Linen tee</span>
+      <span>Gift-ready TVK box</span>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="photo" id="heroPhoto"></div>
+  </div>
+
+  <div class="hero-scroll">
+    <span class="track"></span>
+    <span>Scroll</span>
+  </div>
+</header>
+
+<!-- ============ FEATURED PRODUCTS ============ -->
+<section class="section featured" id="shirts">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow"><span class="rule" style="width:32px;"></span>The Collection</span>
+      <h2>Choose Your Founder’s Box</h2>
+      <p>White linen shirts and tees with the TVK mark, packed for gifting in the Founder’s Edition box. Pick one piece or reserve the full set.</p>
+    </div>
+
+    <div class="product-grid four">
+      <!-- 1 · Linen Shirt · Full Sleeve -->
+      <article class="card reveal" id="shirt-full">
+        <div class="card-media">
+          <img src="assets/shirt-hero.png" alt="TVK white linen shirt, full sleeve" style="object-position:center 42%;" />
+          <span class="tag">Veteran's Legacy</span>
+        </div>
+        <div class="card-body">
+          <span class="name">Linen Shirt · Full Sleeve</span>
+          <span class="desc">100% white linen · button-down · leather legacy tag</span>
+          <div class="card-foot">
+            <span class="price">₹3,499</span>
+            <button class="add" type="button" data-product="Linen Shirt · Full Sleeve" data-price="3499">Reserve</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 2 · Linen T-Shirt · Full Sleeve -->
+      <article class="card reveal d1" id="tshirts">
+        <div class="card-media">
+          <img src="assets/linen-label.jpg" alt="TVK linen apparel label on white fabric" style="object-position:center 54%;" />
+          <span class="tag">New</span>
+        </div>
+        <div class="card-body">
+          <span class="name">Linen T-Shirt · Full Sleeve</span>
+          <span class="desc">Linen-blend jersey · embroidered flag · relaxed fit</span>
+          <div class="card-foot">
+            <span class="price">₹1,999</span>
+            <button class="add" type="button" data-product="Linen T-Shirt · Full Sleeve" data-price="1999">Reserve</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 3 · Linen Shirt · Half Sleeve -->
+      <article class="card reveal d2">
+        <div class="card-media">
+          <img src="assets/shirt-hanger.jpg" alt="TVK white linen shirt styling and close-up details" style="object-position:center 48%;" />
+          <span class="tag">Summer</span>
+        </div>
+        <div class="card-body">
+          <span class="name">Linen Shirt · Half Sleeve</span>
+          <span class="desc">100% white linen · short sleeve · woven crest label</span>
+          <div class="card-foot">
+            <span class="price">₹2,999</span>
+            <button class="add" type="button" data-product="Linen Shirt · Half Sleeve" data-price="2999">Reserve</button>
+          </div>
+        </div>
+      </article>
+
+      <!-- 4 · Linen T-Shirt · Half Sleeve -->
+      <article class="card reveal d3">
+        <div class="card-media">
+          <img src="assets/tamil-launch.jpg" alt="Folded white TVK clothing with maroon and gold flag detail" style="object-position:center 58%;" />
+          <span class="tag">Everyday</span>
+        </div>
+        <div class="card-body">
+          <span class="name">Linen T-Shirt · Half Sleeve</span>
+          <span class="desc">Linen-blend jersey · short sleeve · gold mark</span>
+          <div class="card-foot">
+            <span class="price">₹1,799</span>
+            <button class="add" type="button" data-product="Linen T-Shirt · Half Sleeve" data-price="1799">Reserve</button>
+          </div>
+        </div>
+      </article>
+    </div>
+
+    <div class="combos reveal">
+      <span class="combos-eyebrow">Save with the Combos</span>
+      <div class="combo-grid">
+        <div class="combo">
+          <h4>The Classic Combo</h4>
+          <p>Full-Sleeve Shirt + Full-Sleeve Tee</p>
+          <div class="combo-price"><span class="now">₹4,999</span><span class="was">₹5,498</span></div>
+          <button class="add combo-add" type="button" data-product="The Classic Combo" data-price="4999">Reserve Combo</button>
+        </div>
+        <div class="combo">
+          <h4>The Summer Combo</h4>
+          <p>Half-Sleeve Shirt + Half-Sleeve Tee</p>
+          <div class="combo-price"><span class="now">₹4,299</span><span class="was">₹4,798</span></div>
+          <button class="add combo-add" type="button" data-product="The Summer Combo" data-price="4299">Reserve Combo</button>
+        </div>
+        <div class="combo feature">
+          <span class="combo-tag">Best Value</span>
+          <h4>The Full Legacy Set</h4>
+          <p>All four pieces · gift-boxed</p>
+          <div class="combo-price"><span class="now">₹8,999</span><span class="was">₹10,296</span></div>
+          <button class="add combo-add" type="button" data-product="The Full Legacy Set" data-price="8999">Reserve Set</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PACKAGING SHOWCASE ============ -->
+<section class="section packaging" id="packaging">
+  <div class="wrap pack-grid">
+    <figure class="pack-figure reveal" data-parallax="0.06">
+      <img src="assets/founders-edition.jpg" alt="TVK Founder's Edition luxury gift box with gold foil, elephants and lion seal" />
+      <span class="frame"></span>
+    </figure>
+    <div class="pack-copy">
+      <span class="eyebrow reveal">Founder's Edition Packaging</span>
+      <h2 class="reveal d1">Unbox the <em class="serif" style="font-style:italic;color:var(--gold-soft);">Legacy.</em></h2>
+      <p class="tamil serif reveal d1">பெருமை · நோக்கம் · மக்கள்</p>
+      <p class="reveal d2">Every TVK order arrives in an oxblood gift box finished in gold foil — wax-sealed with the lion crest, embossed with heritage elephants, and lined with tissue bearing the wordmark. A keepsake before it's ever opened.</p>
+      <ul class="pack-feats">
+        <li class="reveal d2"><span class="n">01</span><span>Gold-foil wordmark &amp; thin hairline framing</span></li>
+        <li class="reveal d2"><span class="n">02</span><span>Hand-pressed lion wax seal on every box</span></li>
+        <li class="reveal d3"><span class="n">03</span><span>Numbered Founder's Edition certificate inside</span></li>
+        <li class="reveal d3"><span class="n">04</span><span>"Thank you for being part of the movement."</span></li>
+      </ul>
+      <div class="pack-edition reveal d3">
+        <span class="num">001 / 500</span>
+        <span class="lbl">Founder's Edition</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BUYER CONFIDENCE ============ -->
+<section class="section buyer-info" id="buyer-info">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow"><span class="rule" style="width:32px;"></span>Before You Order</span>
+      <h2>Launch-Ready Details for Buyers</h2>
+      <p>Clear sizing, delivery, returns, and brand-use notes reduce hesitation before checkout.</p>
+    </div>
+    <div class="info-grid">
+      <article class="info-block reveal" id="size-guide">
+        <span class="info-kicker">Size Guide</span>
+        <h3>XS to XXL</h3>
+        <p>Relaxed Indian fit. Add a size chart with chest, shoulder, length, and sleeve measurements before launch.</p>
+      </article>
+      <article class="info-block reveal d1" id="shipping">
+        <span class="info-kicker">Shipping</span>
+        <h3>Gift-box protected</h3>
+        <p>Ship each box in an outer carton with tracking. Publish delivery timelines by city and state.</p>
+      </article>
+      <article class="info-block reveal d2" id="returns">
+        <span class="info-kicker">Returns</span>
+        <h3>7-day fit exchange</h3>
+        <p>Accept unused apparel with tags and box intact. State refund/exchange rules clearly on checkout.</p>
+      </article>
+      <article class="info-block reveal d3" id="contact">
+        <span class="info-kicker">Contact</span>
+        <h3>Pre-order support</h3>
+        <p><a href="mailto:orders@tvkoutfitters.com">orders@tvkoutfitters.com</a><br />Replace with your live WhatsApp and support email.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ LEGACY TIMELINE (vertical) ============ -->
+<section class="section legacy" id="story">
+  <div class="wrap">
+    <div class="legacy-intro head on-maroon reveal">
+      <span class="eyebrow"><span class="flag" aria-hidden="true"><svg width="30" height="20" viewBox="0 0 34 22" fill="none"><line x1="3" y1="1" x2="3" y2="21" stroke="#C9A24A" stroke-width="1.6" stroke-linecap="round"/><path d="M5 4 H30 V9 H5 Z" fill="#B8252A"/><path d="M5 9 H30 V14 H5 Z" fill="#E8B23A"/></svg></span>Our Story</span>
+      <h2 class="gold-text">From a Movement to a Mandate</h2>
+      <div class="taglines">
+        <span>Pride. Purpose. People.</span>
+        <span style="opacity:.5;">·</span>
+        <span>Inspired apparel for supporters.</span>
+      </div>
+    </div>
+
+    <div class="vtimeline">
+      <span class="vline" aria-hidden="true"><span class="vline-fill" id="vlineFill"></span></span>
+
+      <div class="vstep reveal">
+        <div class="vyear"><span class="yr">2011</span><span class="ylabel">The Roots</span></div>
+        <span class="vdot" aria-hidden="true"></span>
+        <div class="vcard">
+          <h3>A Movement Takes Shape</h3>
+          <p>Vijay Makkal Iyakkam turns a vast fan network into a statewide welfare movement — schools, relief work and grassroots service that would one day become a party.</p>
+        </div>
+      </div>
+
+      <div class="vstep reveal">
+        <div class="vyear"><span class="yr">2024</span><span class="ylabel">02 February</span></div>
+        <span class="vdot" aria-hidden="true"></span>
+        <div class="vcard">
+          <h3>A Party is Born</h3>
+          <p>Thalapathy Vijay launches Tamilaga Vettri Kazhagam, declaring his intent to contest the 2026 Assembly election. The movement crystallises into electoral form.</p>
+        </div>
+      </div>
+
+      <div class="vstep reveal">
+        <div class="vyear"><span class="yr">2024</span><span class="ylabel">27 October</span></div>
+        <span class="vdot" aria-hidden="true"></span>
+        <div class="vcard">
+          <h3>The First Conference</h3>
+          <p>TVK holds its first political conference at Vikravandi, drawing a reported 800,000 people. Vijay unveils the party's ideology — secularism, social justice, egalitarianism.</p>
+        </div>
+      </div>
+
+      <div class="vstep reveal">
+        <div class="vyear"><span class="yr">2025</span><span class="ylabel">Building the Base</span></div>
+        <span class="vdot" aria-hidden="true"></span>
+        <div class="vcard">
+          <h3>Ward by Ward</h3>
+          <p>A statewide enrolment drive, 70,000 booth agents and a second conference in Madurai. The party organises across Tamil Nadu, readying for the mandate ahead.</p>
+        </div>
+      </div>
+
+      <div class="vstep reveal">
+        <div class="vyear"><span class="yr">2026</span><span class="ylabel">04 May</span></div>
+        <span class="vdot" aria-hidden="true"></span>
+        <div class="vcard">
+          <h3>The People's Mandate</h3>
+          <p>TVK emerges as the single largest party with 108 seats. Vijay wins both Perambur and Tiruchirappalli East. Tamil Nadu chooses change.</p>
+        </div>
+      </div>
+
+      <div class="vstep reveal is-final">
+        <div class="vyear"><span class="yr">2026</span><span class="ylabel">10 May</span></div>
+        <span class="vdot" aria-hidden="true"></span>
+        <div class="vcard">
+          <span class="vtag">Thalapathy · Chief Minister</span>
+          <h3>Thalapathy Becomes CM</h3>
+          <p>Vijay is sworn in as Chief Minister of Tamil Nadu — a title first given by fans, now earned through the people's trust. The legacy becomes power; the work begins.</p>
+        </div>
+      </div>
+    </div>
+    <p class="legal-note reveal">Before going live, confirm usage rights for party names, symbols, flag artwork, leader references, and any official marks used in the store.</p>
+  </div>
+</section>
+
+<!-- ============ QUALITY STRIP ============ -->
+<section class="section quality">
+  <div class="wrap">
+    <div class="head reveal">
+      <span class="eyebrow"><span class="rule" style="width:32px;"></span>The TVK Standard</span>
+      <h2>Crafted Without Compromise</h2>
+    </div>
+    <div class="quality-grid">
+      <div class="qcell reveal">
+        <span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M24 6c-6 5-12 5-16 5 0 14 6 26 16 31 10-5 16-17 16-31-4 0-10 0-16-5Z"/><path d="M18 24l4 4 8-9" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <h4>100% Linen</h4>
+          <p>Breathable white linen for shirts, with linen-blend tees clearly labelled.</p>
+      </div>
+      <div class="qcell reveal d1">
+        <span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M8 24c8-10 24-10 32 0-8 10-24 10-32 0Z"/><circle cx="24" cy="24" r="4"/><path d="M24 6v4M24 38v4" stroke-linecap="round"/></svg></span>
+        <h4>Premium Stitching</h4>
+        <p>Reinforced seams and hand-finished detailing built to outlast trends.</p>
+      </div>
+      <div class="qcell reveal d2">
+        <span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="9" y="18" width="30" height="22" rx="2"/><path d="M6 18h36M24 18v22" /><path d="M24 18c0-6-4-10-8-8-3 1.5-2 6 8 8Zm0 0c0-6 4-10 8-8 3 1.5 2 6-8 8Z" stroke-linejoin="round"/></svg></span>
+        <h4>Gift-Ready Packaging</h4>
+        <p>Every order ships in the gold-foiled Founder's Edition keepsake box.</p>
+      </div>
+      <div class="qcell reveal d3">
+        <span class="ic"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M24 5l4.6 9.3 10.3 1.5-7.4 7.3 1.7 10.2L24 38.4l-9.2 4.9 1.7-10.2-7.4-7.3 10.3-1.5L24 5Z" stroke-linejoin="round"/></svg></span>
+        <h4>Made in Tamil Nadu</h4>
+        <p>Designed, cut, and crafted with pride in the heart of Tamil Nadu.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MOVEMENT / NEWSLETTER ============ -->
+<section class="section movement">
+  <div class="wrap">
+    <span class="eyebrow reveal" style="color:var(--gold);display:inline-block;margin-bottom:20px;">Join the Movement</span>
+    <h2 class="reveal d1 gold-text">Built for the Bold.<br />Made for the Future.</h2>
+    <p class="tamil serif reveal d1">தமிழனின் அடையாளம்</p>
+    <p class="reveal d2">Be first to the next drop, founder's editions, and the stories behind every stitch. The legacy continues — with you in it.</p>
+    <form class="subscribe reveal d2" id="subForm">
+      <input type="email" placeholder="Enter your email" aria-label="Email" required />
+      <button type="submit" class="btn btn-gold">Join Now</button>
+    </form>
+    <p class="micro reveal d3">No spam. Only the legacy. · Est. 2024 · Tamil Nadu</p>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <svg class="footer-watermark" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+    <circle cx="100" cy="100" r="78" stroke="#C9A24A" stroke-width="2"/>
+    <circle cx="100" cy="100" r="64" stroke="#C9A24A" stroke-width="1"/>
+    <text x="100" y="112" text-anchor="middle" font-family="Cormorant Garamond, serif" font-weight="600" font-size="44" fill="#C9A24A">TVK</text>
+    <path d="M100 30 l4 8 8 1 -6 6 1.5 8 -7.5-4 -7.5 4 1.5-8 -6-6 8-1Z" fill="#C9A24A"/>
+  </svg>
+  <div class="wrap">
+    <div class="footer-top">
+      <div class="brand-block">
+        <span class="wordmark">
+          <span class="tvk">T<span class="dot"></span>V<span class="dot"></span>K</span>
+          <span class="sub">Outfitters</span>
+        </span>
+        <p>Heritage-luxury apparel from Tamil Nadu. Premium white linen and gift-ready packaging — wear the legacy, live the identity.</p>
+        <div class="socials">
+          <a href="#contact" aria-label="Instagram coming soon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+          <a href="#contact" aria-label="Facebook coming soon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M14 9h3V6h-3c-2.2 0-4 1.8-4 4v2H7v3h3v6h3v-6h3l1-3h-4v-2c0-.6.4-1 1-1Z"/></svg></a>
+          <a href="#contact" aria-label="YouTube coming soon"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M22 8.2a3 3 0 0 0-2.1-2.1C18 5.5 12 5.5 12 5.5s-6 0-7.9.6A3 3 0 0 0 2 8.2 31 31 0 0 0 1.5 12 31 31 0 0 0 2 15.8a3 3 0 0 0 2.1 2.1c1.9.6 7.9.6 7.9.6s6 0 7.9-.6a3 3 0 0 0 2.1-2.1A31 31 0 0 0 22.5 12 31 31 0 0 0 22 8.2ZM10 15V9l5 3-5 3Z"/></svg></a>
+          <a href="https://wa.me/?text=I%20want%20to%20pre-order%20from%20TVK%20Outfitters" target="_blank" rel="noopener" aria-label="WhatsApp pre-order enquiry"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.3A10 10 0 1 0 12 2Zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .1-1.7-.1-.4-.1-.9-.3-1.6-.6-2.8-1.2-4.6-4-4.7-4.2-.1-.2-1.1-1.5-1.1-2.8 0-1.3.7-2 .9-2.2.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 1.9c.1.2.1.3 0 .5l-.4.6c-.2.2-.3.4-.1.7.2.3.9 1.4 1.9 2.3 1.3 1.1 2.3 1.5 2.6 1.6.3.1.5.1.7-.1.2-.2.8-.9 1-1.2.2-.3.4-.2.7-.1l1.9.9c.3.1.5.2.6.4.1.2.1.9-.1 1.4Z"/></svg></a>
+        </div>
+      </div>
+      <div class="fcol">
+        <h5>Shop</h5>
+        <a href="#shirts">Linen Shirts</a>
+        <a href="#tshirts">T-Shirts</a>
+        <a href="#shirts">Founder's Duo</a>
+        <a href="#packaging">Gift Boxes</a>
+      </div>
+      <div class="fcol">
+        <h5>The Brand</h5>
+        <a href="#story">Our Story</a>
+        <a href="#packaging">Packaging</a>
+        <a href="#story">The Movement</a>
+        <a href="#buyer-info">Founder’s Note</a>
+      </div>
+      <div class="fcol">
+        <h5>Support</h5>
+        <a href="#shipping">Shipping</a>
+        <a href="#returns">Returns</a>
+        <a href="#size-guide">Size Guide</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span class="est">Est. 2024 · Tamil Nadu</span>
+      <button class="intro-replay" type="button" onclick="window.tvkReplayIntro && window.tvkReplayIntro()">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12a9 9 0 1 0 3-6.7L3 8"/><path d="M3 4v4h4"/></svg>
+        Replay intro
+      </button>
+      <span class="legal">© 2026 TVK Outfitters. Confirm official mark permissions before public launch.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="intro.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
